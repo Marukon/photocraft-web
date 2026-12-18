@@ -218,6 +218,42 @@
           "value": "no-cache, no-store, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/*.part-*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/app/*.part-*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/app/photocraft-web.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/app/parts.txt",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
     }
   ],
   "caches": [
@@ -328,6 +364,22 @@
     {
       "source": "/*.webm",
       "cacheTtl": 31536000
+    },
+    {
+      "source": "/*.part-*",
+      "cacheTtl": 31536000
+    },
+    {
+      "source": "/app/*.part-*",
+      "cacheTtl": 31536000
+    },
+    {
+      "source": "/app/photocraft-web.js",
+      "cacheTtl": 0
+    },
+    {
+      "source": "/app/parts.txt",
+      "cacheTtl": 0
     }
   ]
 }
